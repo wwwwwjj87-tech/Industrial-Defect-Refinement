@@ -1,0 +1,2 @@
+* text=auto eol=lf
+datasets/magnetic_tile_split_seed42.csv -text
