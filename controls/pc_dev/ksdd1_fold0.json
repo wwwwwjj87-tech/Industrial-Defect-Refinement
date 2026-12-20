@@ -1,0 +1,1412 @@
+{
+ "name": "ksdd1_fold0",
+ "hw": [
+  1408,
+  512
+ ],
+ "reference": {
+  "dataset": "ksdd1_fold0",
+  "backbone": "wideresnet50",
+  "layers": [
+   "layer2",
+   "layer3"
+  ],
+  "coreset_pct": 0.01,
+  "n_train_normal": 188,
+  "n_raw_patches": 1862658,
+  "n_coreset_vectors": 18626,
+  "fit_seconds": 861.12,
+  "peak_fit_vram_mb": 5231.0,
+  "d_low_q05_dev": 1.570900559425354,
+  "d_high_q995_dev": 2.230323076248169,
+  "norm_formula": "clip((raw_map - d_low) / (d_high - d_low), 0.0, 1.0)",
+  "tau_img": 2.899075746536255,
+  "fpr_budget": 2,
+  "small_cutoff_q25": 0.0035844289638932497,
+  "p1_locked_tau_pix": 0.95,
+  "p1_dev_dice_pos": 0.05852176315062547,
+  "p1_dev_dice_small": 0.0
+ },
+ "train": [
+  {
+   "id": "kos04_Part0",
+   "image": "kos04/Part0.jpg"
+  },
+  {
+   "id": "kos04_Part1",
+   "image": "kos04/Part1.jpg"
+  },
+  {
+   "id": "kos04_Part2",
+   "image": "kos04/Part2.jpg"
+  },
+  {
+   "id": "kos04_Part4",
+   "image": "kos04/Part4.jpg"
+  },
+  {
+   "id": "kos04_Part5",
+   "image": "kos04/Part5.jpg"
+  },
+  {
+   "id": "kos04_Part6",
+   "image": "kos04/Part6.jpg"
+  },
+  {
+   "id": "kos04_Part7",
+   "image": "kos04/Part7.jpg"
+  },
+  {
+   "id": "kos05_Part0",
+   "image": "kos05/Part0.jpg"
+  },
+  {
+   "id": "kos05_Part1",
+   "image": "kos05/Part1.jpg"
+  },
+  {
+   "id": "kos05_Part2",
+   "image": "kos05/Part2.jpg"
+  },
+  {
+   "id": "kos05_Part3",
+   "image": "kos05/Part3.jpg"
+  },
+  {
+   "id": "kos05_Part4",
+   "image": "kos05/Part4.jpg"
+  },
+  {
+   "id": "kos05_Part6",
+   "image": "kos05/Part6.jpg"
+  },
+  {
+   "id": "kos05_Part7",
+   "image": "kos05/Part7.jpg"
+  },
+  {
+   "id": "kos06_Part0",
+   "image": "kos06/Part0.jpg"
+  },
+  {
+   "id": "kos06_Part1",
+   "image": "kos06/Part1.jpg"
+  },
+  {
+   "id": "kos06_Part2",
+   "image": "kos06/Part2.jpg"
+  },
+  {
+   "id": "kos06_Part3",
+   "image": "kos06/Part3.jpg"
+  },
+  {
+   "id": "kos06_Part4",
+   "image": "kos06/Part4.jpg"
+  },
+  {
+   "id": "kos06_Part5",
+   "image": "kos06/Part5.jpg"
+  },
+  {
+   "id": "kos06_Part6",
+   "image": "kos06/Part6.jpg"
+  },
+  {
+   "id": "kos07_Part0",
+   "image": "kos07/Part0.jpg"
+  },
+  {
+   "id": "kos07_Part2",
+   "image": "kos07/Part2.jpg"
+  },
+  {
+   "id": "kos07_Part3",
+   "image": "kos07/Part3.jpg"
+  },
+  {
+   "id": "kos07_Part4",
+   "image": "kos07/Part4.jpg"
+  },
+  {
+   "id": "kos07_Part5",
+   "image": "kos07/Part5.jpg"
+  },
+  {
+   "id": "kos07_Part6",
+   "image": "kos07/Part6.jpg"
+  },
+  {
+   "id": "kos07_Part7",
+   "image": "kos07/Part7.jpg"
+  },
+  {
+   "id": "kos11_Part0",
+   "image": "kos11/Part0.jpg"
+  },
+  {
+   "id": "kos11_Part1",
+   "image": "kos11/Part1.jpg"
+  },
+  {
+   "id": "kos11_Part2",
+   "image": "kos11/Part2.jpg"
+  },
+  {
+   "id": "kos11_Part3",
+   "image": "kos11/Part3.jpg"
+  },
+  {
+   "id": "kos11_Part5",
+   "image": "kos11/Part5.jpg"
+  },
+  {
+   "id": "kos11_Part6",
+   "image": "kos11/Part6.jpg"
+  },
+  {
+   "id": "kos11_Part7",
+   "image": "kos11/Part7.jpg"
+  },
+  {
+   "id": "kos13_Part0",
+   "image": "kos13/Part0.jpg"
+  },
+  {
+   "id": "kos13_Part1",
+   "image": "kos13/Part1.jpg"
+  },
+  {
+   "id": "kos13_Part2",
+   "image": "kos13/Part2.jpg"
+  },
+  {
+   "id": "kos13_Part4",
+   "image": "kos13/Part4.jpg"
+  },
+  {
+   "id": "kos13_Part5",
+   "image": "kos13/Part5.jpg"
+  },
+  {
+   "id": "kos13_Part6",
+   "image": "kos13/Part6.jpg"
+  },
+  {
+   "id": "kos13_Part7",
+   "image": "kos13/Part7.jpg"
+  },
+  {
+   "id": "kos14_Part0",
+   "image": "kos14/Part0.jpg"
+  },
+  {
+   "id": "kos14_Part1",
+   "image": "kos14/Part1.jpg"
+  },
+  {
+   "id": "kos14_Part2",
+   "image": "kos14/Part2.jpg"
+  },
+  {
+   "id": "kos14_Part3",
+   "image": "kos14/Part3.jpg"
+  },
+  {
+   "id": "kos14_Part4",
+   "image": "kos14/Part4.jpg"
+  },
+  {
+   "id": "kos14_Part5",
+   "image": "kos14/Part5.jpg"
+  },
+  {
+   "id": "kos14_Part6",
+   "image": "kos14/Part6.jpg"
+  },
+  {
+   "id": "kos16_Part0",
+   "image": "kos16/Part0.jpg"
+  },
+  {
+   "id": "kos16_Part1",
+   "image": "kos16/Part1.jpg"
+  },
+  {
+   "id": "kos16_Part2",
+   "image": "kos16/Part2.jpg"
+  },
+  {
+   "id": "kos16_Part3",
+   "image": "kos16/Part3.jpg"
+  },
+  {
+   "id": "kos16_Part4",
+   "image": "kos16/Part4.jpg"
+  },
+  {
+   "id": "kos16_Part6",
+   "image": "kos16/Part6.jpg"
+  },
+  {
+   "id": "kos16_Part7",
+   "image": "kos16/Part7.jpg"
+  },
+  {
+   "id": "kos17_Part0",
+   "image": "kos17/Part0.jpg"
+  },
+  {
+   "id": "kos17_Part1",
+   "image": "kos17/Part1.jpg"
+  },
+  {
+   "id": "kos17_Part2",
+   "image": "kos17/Part2.jpg"
+  },
+  {
+   "id": "kos17_Part3",
+   "image": "kos17/Part3.jpg"
+  },
+  {
+   "id": "kos17_Part4",
+   "image": "kos17/Part4.jpg"
+  },
+  {
+   "id": "kos17_Part6",
+   "image": "kos17/Part6.jpg"
+  },
+  {
+   "id": "kos17_Part7",
+   "image": "kos17/Part7.jpg"
+  },
+  {
+   "id": "kos18_Part0",
+   "image": "kos18/Part0.jpg"
+  },
+  {
+   "id": "kos18_Part1",
+   "image": "kos18/Part1.jpg"
+  },
+  {
+   "id": "kos18_Part2",
+   "image": "kos18/Part2.jpg"
+  },
+  {
+   "id": "kos18_Part4",
+   "image": "kos18/Part4.jpg"
+  },
+  {
+   "id": "kos18_Part5",
+   "image": "kos18/Part5.jpg"
+  },
+  {
+   "id": "kos18_Part6",
+   "image": "kos18/Part6.jpg"
+  },
+  {
+   "id": "kos18_Part7",
+   "image": "kos18/Part7.jpg"
+  },
+  {
+   "id": "kos20_Part0",
+   "image": "kos20/Part0.jpg"
+  },
+  {
+   "id": "kos20_Part1",
+   "image": "kos20/Part1.jpg"
+  },
+  {
+   "id": "kos20_Part2",
+   "image": "kos20/Part2.jpg"
+  },
+  {
+   "id": "kos20_Part3",
+   "image": "kos20/Part3.jpg"
+  },
+  {
+   "id": "kos20_Part5",
+   "image": "kos20/Part5.jpg"
+  },
+  {
+   "id": "kos20_Part6",
+   "image": "kos20/Part6.jpg"
+  },
+  {
+   "id": "kos20_Part7",
+   "image": "kos20/Part7.jpg"
+  },
+  {
+   "id": "kos23_Part0",
+   "image": "kos23/Part0.jpg"
+  },
+  {
+   "id": "kos23_Part1",
+   "image": "kos23/Part1.jpg"
+  },
+  {
+   "id": "kos23_Part2",
+   "image": "kos23/Part2.jpg"
+  },
+  {
+   "id": "kos23_Part3",
+   "image": "kos23/Part3.jpg"
+  },
+  {
+   "id": "kos23_Part4",
+   "image": "kos23/Part4.jpg"
+  },
+  {
+   "id": "kos23_Part5",
+   "image": "kos23/Part5.jpg"
+  },
+  {
+   "id": "kos23_Part7",
+   "image": "kos23/Part7.jpg"
+  },
+  {
+   "id": "kos24_Part0",
+   "image": "kos24/Part0.jpg"
+  },
+  {
+   "id": "kos24_Part2",
+   "image": "kos24/Part2.jpg"
+  },
+  {
+   "id": "kos24_Part3",
+   "image": "kos24/Part3.jpg"
+  },
+  {
+   "id": "kos24_Part4",
+   "image": "kos24/Part4.jpg"
+  },
+  {
+   "id": "kos24_Part5",
+   "image": "kos24/Part5.jpg"
+  },
+  {
+   "id": "kos24_Part6",
+   "image": "kos24/Part6.jpg"
+  },
+  {
+   "id": "kos24_Part7",
+   "image": "kos24/Part7.jpg"
+  },
+  {
+   "id": "kos29_Part1",
+   "image": "kos29/Part1.jpg"
+  },
+  {
+   "id": "kos29_Part2",
+   "image": "kos29/Part2.jpg"
+  },
+  {
+   "id": "kos29_Part3",
+   "image": "kos29/Part3.jpg"
+  },
+  {
+   "id": "kos29_Part4",
+   "image": "kos29/Part4.jpg"
+  },
+  {
+   "id": "kos29_Part5",
+   "image": "kos29/Part5.jpg"
+  },
+  {
+   "id": "kos29_Part6",
+   "image": "kos29/Part6.jpg"
+  },
+  {
+   "id": "kos29_Part7",
+   "image": "kos29/Part7.jpg"
+  },
+  {
+   "id": "kos31_Part0",
+   "image": "kos31/Part0.jpg"
+  },
+  {
+   "id": "kos31_Part2",
+   "image": "kos31/Part2.jpg"
+  },
+  {
+   "id": "kos31_Part3",
+   "image": "kos31/Part3.jpg"
+  },
+  {
+   "id": "kos31_Part4",
+   "image": "kos31/Part4.jpg"
+  },
+  {
+   "id": "kos31_Part5",
+   "image": "kos31/Part5.jpg"
+  },
+  {
+   "id": "kos31_Part6",
+   "image": "kos31/Part6.jpg"
+  },
+  {
+   "id": "kos31_Part7",
+   "image": "kos31/Part7.jpg"
+  },
+  {
+   "id": "kos33_Part0",
+   "image": "kos33/Part0.jpg"
+  },
+  {
+   "id": "kos33_Part1",
+   "image": "kos33/Part1.jpg"
+  },
+  {
+   "id": "kos33_Part2",
+   "image": "kos33/Part2.jpg"
+  },
+  {
+   "id": "kos33_Part3",
+   "image": "kos33/Part3.jpg"
+  },
+  {
+   "id": "kos33_Part4",
+   "image": "kos33/Part4.jpg"
+  },
+  {
+   "id": "kos33_Part5",
+   "image": "kos33/Part5.jpg"
+  },
+  {
+   "id": "kos33_Part7",
+   "image": "kos33/Part7.jpg"
+  },
+  {
+   "id": "kos34_Part1",
+   "image": "kos34/Part1.jpg"
+  },
+  {
+   "id": "kos34_Part2",
+   "image": "kos34/Part2.jpg"
+  },
+  {
+   "id": "kos34_Part3",
+   "image": "kos34/Part3.jpg"
+  },
+  {
+   "id": "kos34_Part4",
+   "image": "kos34/Part4.jpg"
+  },
+  {
+   "id": "kos34_Part5",
+   "image": "kos34/Part5.jpg"
+  },
+  {
+   "id": "kos34_Part6",
+   "image": "kos34/Part6.jpg"
+  },
+  {
+   "id": "kos34_Part7",
+   "image": "kos34/Part7.jpg"
+  },
+  {
+   "id": "kos35_Part0",
+   "image": "kos35/Part0.jpg"
+  },
+  {
+   "id": "kos35_Part1",
+   "image": "kos35/Part1.jpg"
+  },
+  {
+   "id": "kos35_Part2",
+   "image": "kos35/Part2.jpg"
+  },
+  {
+   "id": "kos35_Part3",
+   "image": "kos35/Part3.jpg"
+  },
+  {
+   "id": "kos35_Part4",
+   "image": "kos35/Part4.jpg"
+  },
+  {
+   "id": "kos35_Part6",
+   "image": "kos35/Part6.jpg"
+  },
+  {
+   "id": "kos35_Part7",
+   "image": "kos35/Part7.jpg"
+  },
+  {
+   "id": "kos36_Part0",
+   "image": "kos36/Part0.jpg"
+  },
+  {
+   "id": "kos36_Part1",
+   "image": "kos36/Part1.jpg"
+  },
+  {
+   "id": "kos36_Part2",
+   "image": "kos36/Part2.jpg"
+  },
+  {
+   "id": "kos36_Part4",
+   "image": "kos36/Part4.jpg"
+  },
+  {
+   "id": "kos36_Part5",
+   "image": "kos36/Part5.jpg"
+  },
+  {
+   "id": "kos36_Part6",
+   "image": "kos36/Part6.jpg"
+  },
+  {
+   "id": "kos36_Part7",
+   "image": "kos36/Part7.jpg"
+  },
+  {
+   "id": "kos39_Part0",
+   "image": "kos39/Part0.jpg"
+  },
+  {
+   "id": "kos39_Part1",
+   "image": "kos39/Part1.jpg"
+  },
+  {
+   "id": "kos39_Part2",
+   "image": "kos39/Part2.jpg"
+  },
+  {
+   "id": "kos39_Part3",
+   "image": "kos39/Part3.jpg"
+  },
+  {
+   "id": "kos39_Part4",
+   "image": "kos39/Part4.jpg"
+  },
+  {
+   "id": "kos39_Part5",
+   "image": "kos39/Part5.jpg"
+  },
+  {
+   "id": "kos40_Part0",
+   "image": "kos40/Part0.jpg"
+  },
+  {
+   "id": "kos40_Part1",
+   "image": "kos40/Part1.jpg"
+  },
+  {
+   "id": "kos40_Part2",
+   "image": "kos40/Part2.jpg"
+  },
+  {
+   "id": "kos40_Part3",
+   "image": "kos40/Part3.jpg"
+  },
+  {
+   "id": "kos40_Part4",
+   "image": "kos40/Part4.jpg"
+  },
+  {
+   "id": "kos40_Part6",
+   "image": "kos40/Part6.jpg"
+  },
+  {
+   "id": "kos40_Part7",
+   "image": "kos40/Part7.jpg"
+  },
+  {
+   "id": "kos42_Part0",
+   "image": "kos42/Part0.jpg"
+  },
+  {
+   "id": "kos42_Part1",
+   "image": "kos42/Part1.jpg"
+  },
+  {
+   "id": "kos42_Part2",
+   "image": "kos42/Part2.jpg"
+  },
+  {
+   "id": "kos42_Part4",
+   "image": "kos42/Part4.jpg"
+  },
+  {
+   "id": "kos42_Part5",
+   "image": "kos42/Part5.jpg"
+  },
+  {
+   "id": "kos42_Part6",
+   "image": "kos42/Part6.jpg"
+  },
+  {
+   "id": "kos42_Part7",
+   "image": "kos42/Part7.jpg"
+  },
+  {
+   "id": "kos44_Part0",
+   "image": "kos44/Part0.jpg"
+  },
+  {
+   "id": "kos44_Part1",
+   "image": "kos44/Part1.jpg"
+  },
+  {
+   "id": "kos44_Part2",
+   "image": "kos44/Part2.jpg"
+  },
+  {
+   "id": "kos44_Part3",
+   "image": "kos44/Part3.jpg"
+  },
+  {
+   "id": "kos44_Part4",
+   "image": "kos44/Part4.jpg"
+  },
+  {
+   "id": "kos44_Part5",
+   "image": "kos44/Part5.jpg"
+  },
+  {
+   "id": "kos44_Part7",
+   "image": "kos44/Part7.jpg"
+  },
+  {
+   "id": "kos45_Part0",
+   "image": "kos45/Part0.jpg"
+  },
+  {
+   "id": "kos45_Part1",
+   "image": "kos45/Part1.jpg"
+  },
+  {
+   "id": "kos45_Part2",
+   "image": "kos45/Part2.jpg"
+  },
+  {
+   "id": "kos45_Part4",
+   "image": "kos45/Part4.jpg"
+  },
+  {
+   "id": "kos45_Part5",
+   "image": "kos45/Part5.jpg"
+  },
+  {
+   "id": "kos45_Part6",
+   "image": "kos45/Part6.jpg"
+  },
+  {
+   "id": "kos45_Part7",
+   "image": "kos45/Part7.jpg"
+  },
+  {
+   "id": "kos48_Part0",
+   "image": "kos48/Part0.jpg"
+  },
+  {
+   "id": "kos48_Part1",
+   "image": "kos48/Part1.jpg"
+  },
+  {
+   "id": "kos48_Part2",
+   "image": "kos48/Part2.jpg"
+  },
+  {
+   "id": "kos48_Part3",
+   "image": "kos48/Part3.jpg"
+  },
+  {
+   "id": "kos48_Part4",
+   "image": "kos48/Part4.jpg"
+  },
+  {
+   "id": "kos48_Part6",
+   "image": "kos48/Part6.jpg"
+  },
+  {
+   "id": "kos48_Part7",
+   "image": "kos48/Part7.jpg"
+  },
+  {
+   "id": "kos49_Part0",
+   "image": "kos49/Part0.jpg"
+  },
+  {
+   "id": "kos49_Part1",
+   "image": "kos49/Part1.jpg"
+  },
+  {
+   "id": "kos49_Part3",
+   "image": "kos49/Part3.jpg"
+  },
+  {
+   "id": "kos49_Part4",
+   "image": "kos49/Part4.jpg"
+  },
+  {
+   "id": "kos49_Part5",
+   "image": "kos49/Part5.jpg"
+  },
+  {
+   "id": "kos49_Part6",
+   "image": "kos49/Part6.jpg"
+  },
+  {
+   "id": "kos49_Part7",
+   "image": "kos49/Part7.jpg"
+  },
+  {
+   "id": "kos50_Part0",
+   "image": "kos50/Part0.jpg"
+  },
+  {
+   "id": "kos50_Part1",
+   "image": "kos50/Part1.jpg"
+  },
+  {
+   "id": "kos50_Part2",
+   "image": "kos50/Part2.jpg"
+  },
+  {
+   "id": "kos50_Part3",
+   "image": "kos50/Part3.jpg"
+  },
+  {
+   "id": "kos50_Part5",
+   "image": "kos50/Part5.jpg"
+  },
+  {
+   "id": "kos50_Part6",
+   "image": "kos50/Part6.jpg"
+  },
+  {
+   "id": "kos50_Part7",
+   "image": "kos50/Part7.jpg"
+  }
+ ],
+ "dev": [
+  {
+   "id": "kos01_Part0",
+   "image": "kos01/Part0.jpg",
+   "mask": "kos01/Part0_label.bmp",
+   "box": [
+    6,
+    72,
+    500,
+    1263
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos01_Part1",
+   "image": "kos01/Part1.jpg",
+   "mask": "kos01/Part1_label.bmp",
+   "box": [
+    6,
+    73,
+    500,
+    1261
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos01_Part2",
+   "image": "kos01/Part2.jpg",
+   "mask": "kos01/Part2_label.bmp",
+   "box": [
+    6,
+    77,
+    500,
+    1254
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos01_Part3",
+   "image": "kos01/Part3.jpg",
+   "mask": "kos01/Part3_label.bmp",
+   "box": [
+    6,
+    74,
+    500,
+    1260
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos01_Part4",
+   "image": "kos01/Part4.jpg",
+   "mask": "kos01/Part4_label.bmp",
+   "box": [
+    6,
+    68,
+    500,
+    1271
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos01_Part5",
+   "image": "kos01/Part5.jpg",
+   "mask": "kos01/Part5_label.bmp",
+   "box": [
+    6,
+    69,
+    500,
+    1270
+   ],
+   "positive": true
+  },
+  {
+   "id": "kos01_Part6",
+   "image": "kos01/Part6.jpg",
+   "mask": "kos01/Part6_label.bmp",
+   "box": [
+    6,
+    72,
+    500,
+    1263
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos01_Part7",
+   "image": "kos01/Part7.jpg",
+   "mask": "kos01/Part7_label.bmp",
+   "box": [
+    6,
+    69,
+    500,
+    1270
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos03_Part0",
+   "image": "kos03/Part0.jpg",
+   "mask": "kos03/Part0_label.bmp",
+   "box": [
+    6,
+    69,
+    500,
+    1270
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos03_Part1",
+   "image": "kos03/Part1.jpg",
+   "mask": "kos03/Part1_label.bmp",
+   "box": [
+    6,
+    70,
+    500,
+    1267
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos03_Part2",
+   "image": "kos03/Part2.jpg",
+   "mask": "kos03/Part2_label.bmp",
+   "box": [
+    6,
+    74,
+    500,
+    1260
+   ],
+   "positive": true
+  },
+  {
+   "id": "kos03_Part3",
+   "image": "kos03/Part3.jpg",
+   "mask": "kos03/Part3_label.bmp",
+   "box": [
+    6,
+    73,
+    500,
+    1261
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos03_Part4",
+   "image": "kos03/Part4.jpg",
+   "mask": "kos03/Part4_label.bmp",
+   "box": [
+    6,
+    73,
+    500,
+    1261
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos03_Part5",
+   "image": "kos03/Part5.jpg",
+   "mask": "kos03/Part5_label.bmp",
+   "box": [
+    6,
+    73,
+    500,
+    1261
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos03_Part6",
+   "image": "kos03/Part6.jpg",
+   "mask": "kos03/Part6_label.bmp",
+   "box": [
+    6,
+    74,
+    500,
+    1259
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos03_Part7",
+   "image": "kos03/Part7.jpg",
+   "mask": "kos03/Part7_label.bmp",
+   "box": [
+    6,
+    70,
+    500,
+    1267
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos12_Part0",
+   "image": "kos12/Part0.jpg",
+   "mask": "kos12/Part0_label.bmp",
+   "box": [
+    6,
+    70,
+    500,
+    1267
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos12_Part1",
+   "image": "kos12/Part1.jpg",
+   "mask": "kos12/Part1_label.bmp",
+   "box": [
+    6,
+    77,
+    500,
+    1253
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos12_Part2",
+   "image": "kos12/Part2.jpg",
+   "mask": "kos12/Part2_label.bmp",
+   "box": [
+    6,
+    74,
+    500,
+    1260
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos12_Part3",
+   "image": "kos12/Part3.jpg",
+   "mask": "kos12/Part3_label.bmp",
+   "box": [
+    6,
+    75,
+    500,
+    1257
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos12_Part4",
+   "image": "kos12/Part4.jpg",
+   "mask": "kos12/Part4_label.bmp",
+   "box": [
+    6,
+    69,
+    500,
+    1269
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos12_Part5",
+   "image": "kos12/Part5.jpg",
+   "mask": "kos12/Part5_label.bmp",
+   "box": [
+    6,
+    63,
+    500,
+    1282
+   ],
+   "positive": true
+  },
+  {
+   "id": "kos12_Part6",
+   "image": "kos12/Part6.jpg",
+   "mask": "kos12/Part6_label.bmp",
+   "box": [
+    6,
+    71,
+    500,
+    1265
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos12_Part7",
+   "image": "kos12/Part7.jpg",
+   "mask": "kos12/Part7_label.bmp",
+   "box": [
+    6,
+    67,
+    500,
+    1273
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos22_Part0",
+   "image": "kos22/Part0.jpg",
+   "mask": "kos22/Part0_label.bmp",
+   "box": [
+    6,
+    70,
+    500,
+    1267
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos22_Part1",
+   "image": "kos22/Part1.jpg",
+   "mask": "kos22/Part1_label.bmp",
+   "box": [
+    6,
+    72,
+    500,
+    1264
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos22_Part2",
+   "image": "kos22/Part2.jpg",
+   "mask": "kos22/Part2_label.bmp",
+   "box": [
+    6,
+    76,
+    500,
+    1255
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos22_Part3",
+   "image": "kos22/Part3.jpg",
+   "mask": "kos22/Part3_label.bmp",
+   "box": [
+    6,
+    80,
+    500,
+    1247
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos22_Part4",
+   "image": "kos22/Part4.jpg",
+   "mask": "kos22/Part4_label.bmp",
+   "box": [
+    6,
+    75,
+    500,
+    1258
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos22_Part5",
+   "image": "kos22/Part5.jpg",
+   "mask": "kos22/Part5_label.bmp",
+   "box": [
+    6,
+    77,
+    500,
+    1253
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos22_Part6",
+   "image": "kos22/Part6.jpg",
+   "mask": "kos22/Part6_label.bmp",
+   "box": [
+    6,
+    74,
+    500,
+    1259
+   ],
+   "positive": true
+  },
+  {
+   "id": "kos22_Part7",
+   "image": "kos22/Part7.jpg",
+   "mask": "kos22/Part7_label.bmp",
+   "box": [
+    6,
+    65,
+    500,
+    1277
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos26_Part0",
+   "image": "kos26/Part0.jpg",
+   "mask": "kos26/Part0_label.bmp",
+   "box": [
+    6,
+    72,
+    500,
+    1263
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos26_Part1",
+   "image": "kos26/Part1.jpg",
+   "mask": "kos26/Part1_label.bmp",
+   "box": [
+    6,
+    73,
+    500,
+    1261
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos26_Part2",
+   "image": "kos26/Part2.jpg",
+   "mask": "kos26/Part2_label.bmp",
+   "box": [
+    6,
+    77,
+    500,
+    1254
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos26_Part3",
+   "image": "kos26/Part3.jpg",
+   "mask": "kos26/Part3_label.bmp",
+   "box": [
+    6,
+    74,
+    500,
+    1260
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos26_Part4",
+   "image": "kos26/Part4.jpg",
+   "mask": "kos26/Part4_label.bmp",
+   "box": [
+    6,
+    68,
+    500,
+    1271
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos26_Part5",
+   "image": "kos26/Part5.jpg",
+   "mask": "kos26/Part5_label.bmp",
+   "box": [
+    6,
+    69,
+    500,
+    1270
+   ],
+   "positive": true
+  },
+  {
+   "id": "kos26_Part6",
+   "image": "kos26/Part6.jpg",
+   "mask": "kos26/Part6_label.bmp",
+   "box": [
+    6,
+    72,
+    500,
+    1263
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos26_Part7",
+   "image": "kos26/Part7.jpg",
+   "mask": "kos26/Part7_label.bmp",
+   "box": [
+    6,
+    69,
+    500,
+    1270
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos32_Part0",
+   "image": "kos32/Part0.jpg",
+   "mask": "kos32/Part0_label.bmp",
+   "box": [
+    6,
+    77,
+    500,
+    1253
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos32_Part1",
+   "image": "kos32/Part1.jpg",
+   "mask": "kos32/Part1_label.bmp",
+   "box": [
+    6,
+    84,
+    500,
+    1240
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos32_Part2",
+   "image": "kos32/Part2.jpg",
+   "mask": "kos32/Part2_label.bmp",
+   "box": [
+    6,
+    84,
+    500,
+    1240
+   ],
+   "positive": true
+  },
+  {
+   "id": "kos32_Part3",
+   "image": "kos32/Part3.jpg",
+   "mask": "kos32/Part3_label.bmp",
+   "box": [
+    6,
+    81,
+    500,
+    1246
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos32_Part4",
+   "image": "kos32/Part4.jpg",
+   "mask": "kos32/Part4_label.bmp",
+   "box": [
+    6,
+    79,
+    500,
+    1249
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos32_Part5",
+   "image": "kos32/Part5.jpg",
+   "mask": "kos32/Part5_label.bmp",
+   "box": [
+    6,
+    76,
+    500,
+    1255
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos32_Part6",
+   "image": "kos32/Part6.jpg",
+   "mask": "kos32/Part6_label.bmp",
+   "box": [
+    6,
+    72,
+    500,
+    1263
+   ],
+   "positive": false
+  },
+  {
+   "id": "kos32_Part7",
+   "image": "kos32/Part7.jpg",
+   "mask": "kos32/Part7_label.bmp",
+   "box": [
+    6,
+    78,
+    500,
+    1251
+   ],
+   "positive": false
+  }
+ ],
+ "ref_scores": [
+  2.6242659091949463,
+  3.373192071914673,
+  2.6347157955169678,
+  2.5766804218292236,
+  2.5838205814361572,
+  2.51716947555542,
+  2.5594429969787598,
+  2.4923455715179443,
+  2.502185821533203,
+  2.5679891109466553,
+  2.8062775135040283,
+  2.6206586360931396,
+  2.4392940998077393,
+  2.4999337196350098,
+  2.741579532623291,
+  2.5985376834869385,
+  2.5134146213531494,
+  2.5425221920013428,
+  2.7727959156036377,
+  2.7502927780151367,
+  2.567798137664795,
+  2.432016134262085,
+  2.695943593978882,
+  2.5015058517456055,
+  2.5656630992889404,
+  2.4828176498413086,
+  2.591606855392456,
+  2.6012115478515625,
+  2.436885356903076,
+  2.380869150161743,
+  3.1626956462860107,
+  2.720158576965332,
+  2.6242659091949463,
+  3.373192071914673,
+  2.6347157955169678,
+  2.5766804218292236,
+  2.5838205814361572,
+  2.51716947555542,
+  2.5594429969787598,
+  2.4923455715179443,
+  2.4226229190826416,
+  2.671921491622925,
+  2.474787712097168,
+  2.6081247329711914,
+  2.899075746536255,
+  2.6005849838256836,
+  2.697341203689575,
+  2.72747540473938
+ ]
+}
