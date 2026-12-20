@@ -1,0 +1,3 @@
+# Offline statistics and figures. run_results.py needs only Python.
+numpy>=1.23
+matplotlib>=3.7
